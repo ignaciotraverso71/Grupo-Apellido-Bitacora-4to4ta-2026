@@ -1,2 +1,2 @@
 # Grupo-Apellido-Bitacora-4to4ta-2026
-Bitácoras de mi trabajo en el proyecto final de la materia Proyecto Informático 1
+Hoy trabaje en tal cosa o investigue tal cosa o etc etc etc.
